@@ -20,7 +20,8 @@
         "statsValColor": "#79c0ff",
         "dividerColor": "#30363d",
         "showFollowing": false,
-        "showTitle": false
+        "showTitle": false,
+        "borderColor": "transparent"
       },
       "locked": false,
       "visible": true,
@@ -53,7 +54,8 @@
         "animationType": "none",
         "animationPreviewKey": 4,
         "backgroundColor": "transparent",
-        "showTitle": false
+        "showTitle": false,
+        "borderColor": "transparent"
       },
       "locked": false,
       "visible": true,
@@ -74,7 +76,9 @@
       },
       "config": {
         "showTitle": false,
-        "customBio": "Developmental psycholinguistics, fNIRS, cognitive science, Bayesian stats, R."
+        "customBio": "Developmental psycholinguistics, fNIRS, cognitive science, Bayesian stats, R.",
+        "backgroundColor": "transparent",
+        "borderColor": "transparent"
       },
       "locked": false,
       "visible": true,
@@ -96,12 +100,13 @@
         "accentColor": "#ffb454",
         "customTitle": "Terminal Telemetry",
         "backgroundColor": "transparent",
-        "secondaryColor": "#ffb800",
+        "secondaryColor": "#ffa348",
         "ledColor": "#ffb454",
         "animationType": "none",
         "animationPreviewKey": 8,
         "borderColor": "transparent",
-        "showTitle": false
+        "showTitle": false,
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
