@@ -4,16 +4,16 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 0,
-        "y": 108
+        "x": 302,
+        "y": 48
       },
       "size": {
-        "width": 424,
-        "height": 232
+        "width": 488,
+        "height": 192
       },
       "config": {
         "backgroundColor": "transparent",
-        "headerColor": "#c5ff4a",
+        "headerColor": "#88c0d0",
         "labelColor": "#ffa657",
         "dotColor": "#484f58",
         "valueColor": "#f0f6fc",
@@ -21,7 +21,8 @@
         "dividerColor": "#30363d",
         "showFollowing": false,
         "showTitle": false,
-        "borderColor": "transparent"
+        "borderColor": "transparent",
+        "showStatsSection": false
       },
       "locked": false,
       "visible": true,
@@ -29,56 +30,25 @@
       "instanceId": "widget_1796937266089_2"
     },
     {
-      "widgetId": "tech-stack",
-      "name": "Tech-stack Widget",
-      "position": {
-        "x": 424,
-        "y": 108
-      },
-      "size": {
-        "width": 352,
-        "height": 216
-      },
-      "config": {
-        "selectedTechs": [
-          "py",
-          "r",
-          "julia",
-          "docker",
-          "githubactions",
-          "matlab",
-          "bash"
-        ],
-        "theme": "light",
-        "perLine": 4,
-        "animationType": "none",
-        "animationPreviewKey": 4,
-        "backgroundColor": "transparent",
-        "showTitle": false,
-        "borderColor": "transparent"
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 6,
-      "instanceId": "widget_1796937266089_5"
-    },
-    {
       "instanceId": "widget_dc28bf0b-5560-4f92-82ab-4a32ac027d40",
       "widgetId": "bio",
       "name": "Bio Widget",
       "position": {
-        "x": 0,
-        "y": 0
+        "x": 10,
+        "y": 44
       },
       "size": {
-        "width": 800,
-        "height": 108
+        "width": 304,
+        "height": 188
       },
       "config": {
         "showTitle": false,
-        "customBio": "Developmental psycholinguistics, fNIRS, cognitive science, Bayesian stats, R.",
+        "customBio": "Developmental psycholinguistics\nfNIRS\nCognitive science\nBayesian stats\nReproducibility",
         "backgroundColor": "transparent",
-        "borderColor": "transparent"
+        "borderColor": "transparent",
+        "customLocation": "",
+        "customBlog": "",
+        "textAlign": "left"
       },
       "locked": false,
       "visible": true,
@@ -89,8 +59,8 @@
       "widgetId": "surveillance-telemetry",
       "name": "Surveillance-telemetry Widget",
       "position": {
-        "x": 0,
-        "y": 348
+        "x": 10,
+        "y": 224
       },
       "size": {
         "width": 780,
