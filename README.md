@@ -2,4 +2,8 @@ Cognitive scientist interested in language acquisition, fNIRS, and Bayesian mode
 
 :round_pushpin: Post-doctoral researcher at Institut de Recerca Sant Joan de Déu (Barcelona, Spain).
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=gongcastro&hide_border=true&hide_title=true&border_radius=0)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gongcastro/gongcastro/gitascii/profiles/default/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gongcastro/gongcastro/gitascii/profiles/default/light.svg">
+  <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/gongcastro/gongcastro/gitascii/profiles/default/dark.svg" width="100%">
+</picture>
