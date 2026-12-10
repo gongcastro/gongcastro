@@ -1,0 +1,153 @@
+{
+  "widgets": [
+    {
+      "widgetId": "terminal-info",
+      "name": "Terminal-info Widget",
+      "position": {
+        "x": 0,
+        "y": 108
+      },
+      "size": {
+        "width": 424,
+        "height": 232
+      },
+      "config": {
+        "backgroundColor": "transparent",
+        "headerColor": "#c5ff4a",
+        "labelColor": "#ffa657",
+        "dotColor": "#484f58",
+        "valueColor": "#f0f6fc",
+        "statsValColor": "#79c0ff",
+        "dividerColor": "#30363d",
+        "showFollowing": false,
+        "showTitle": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1796937266089_2"
+    },
+    {
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
+      "position": {
+        "x": 424,
+        "y": 108
+      },
+      "size": {
+        "width": 352,
+        "height": 216
+      },
+      "config": {
+        "selectedTechs": [
+          "py",
+          "r",
+          "julia",
+          "docker",
+          "githubactions",
+          "matlab",
+          "bash"
+        ],
+        "theme": "light",
+        "perLine": 4,
+        "animationType": "none",
+        "animationPreviewKey": 4,
+        "backgroundColor": "transparent",
+        "showTitle": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1796937266089_5"
+    },
+    {
+      "instanceId": "widget_dc28bf0b-5560-4f92-82ab-4a32ac027d40",
+      "widgetId": "bio",
+      "name": "Bio Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 108
+      },
+      "config": {
+        "showTitle": false,
+        "customBio": "Developmental psycholinguistics, fNIRS, cognitive science, Bayesian stats, R."
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_e4644f89-c5b8-4315-b7b2-9b6f8cd8c179",
+      "widgetId": "surveillance-telemetry",
+      "name": "Surveillance-telemetry Widget",
+      "position": {
+        "x": 0,
+        "y": 348
+      },
+      "size": {
+        "width": 780,
+        "height": 420
+      },
+      "config": {
+        "accentColor": "#ffb454",
+        "customTitle": "Terminal Telemetry",
+        "backgroundColor": "transparent",
+        "secondaryColor": "#ffb800",
+        "ledColor": "#ffb454",
+        "animationType": "none",
+        "animationPreviewKey": 8,
+        "borderColor": "transparent",
+        "showTitle": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_2ef3b6e9-0872-4b0d-a3e2-5f159d175dda",
+      "widgetId": "godprofile-wakatime",
+      "name": "Godprofile-wakatime Widget",
+      "position": {
+        "x": 0,
+        "y": 824
+      },
+      "size": {
+        "width": 420,
+        "height": 260
+      },
+      "config": {
+        "accentColor": "#b6a891",
+        "hiddenWakatimeLangs": [
+          "Java",
+          "PHP",
+          "Rust",
+          "HTML",
+          "TypeScript",
+          "Ruby",
+          "Go",
+          "CSS"
+        ]
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 5
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#ffb800",
+    "borderColor": "#252525",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 12,
+    "padding": 28,
+    "themeMode": "auto",
+    "templateStyle": "native",
+    "transparentBackground": true
+  },
+  "templateId": "terminal"
+}
